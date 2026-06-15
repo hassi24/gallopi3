@@ -8,7 +8,7 @@ from utils.components import (
     render_duolingo_result, v       
     render_header_stats,
     render_lesson_complete,
-)
+
 from utils.lesson_feedback import check_answer, parse_key_points
 from utils.progression import CATEGORIES, complete_level, is_level_unlocked, xp_for_score
 from utils.questions import pick_question
